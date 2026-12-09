@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.1](https://github.com/moulibheemaneti/adaptive_navbar/compare/adaptive_navbar-v2.0.0...adaptive_navbar-v2.0.1) (2026-12-09)
+
+
+### Miscellaneous
+
+* **deps:** upgrade flutter to 3.50.2 and all packages ([#33](https://github.com/moulibheemaneti/adaptive_navbar/issues/33)) ([a86ef65](https://github.com/moulibheemaneti/adaptive_navbar/commit/a86ef65cde15268afe70838ba08682323a4ff6e0))
+
 ## [2.0.0](https://github.com/moulibheemaneti/adaptive_navbar/compare/adaptive_navbar-v1.4.2...adaptive_navbar-v2.0.0) (2026-11-20)
 
 
